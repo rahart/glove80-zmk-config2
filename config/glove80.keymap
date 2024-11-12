@@ -118,7 +118,7 @@
 
         layer_symb {
             bindings = <
-&trans       &trans          &trans                &trans                 &trans                                                                                                &trans    &trans       &trans     &trans   &trans
+&trans       &kp NUMBER_1    &trans                &trans                 &trans                                                                                                &trans    &trans       &trans     &trans   &trans
 &trans       &kp GRAVE       &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp SEMI          &kp COMMA                                                               &trans      &trans    &trans       &trans     &trans   &trans
 &kp EXCL     &kp LEFT_BRACE  &kp SQT               &kp DOUBLE_QUOTES      &kp RIGHT_BRACE   &kp QUESTION                                                            &trans      &kp DEL   &kp LS(TAB)  &trans     &trans   &trans
 &kp HASH     &kp CARET       &kp EQUAL             &kp UNDER              &kp DOLLAR        &kp STAR                                                                &kp PERIOD  &kp BSPC  &kp TAB      &kp SPACE  &kp RET  &trans
